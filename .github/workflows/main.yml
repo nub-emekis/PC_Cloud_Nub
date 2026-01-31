@@ -1,4 +1,4 @@
-name: Nub_Mx
+name: RDP
 
 on:
   workflow_dispatch:
